@@ -80,7 +80,7 @@ def compare(current, previous):
 
 def main():
     parser = argparse.ArgumentParser(description='On-demand, read-only Windows disk scan; no scheduling or cleanup.')
-    parser.add_argument('--root', default='C:\\')
+    parser.add_argument('--root', default=os.environ.get('SystemDrive', 'C:') + '\\')
     parser.add_argument('--state-dir', required=True)
     args = parser.parse_args()
     state = Path(args.state_dir)

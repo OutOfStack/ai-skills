@@ -1,0 +1,22 @@
+[
+  {"query": "C: is full again. What's eating my disk space? Just investigate.", "should_trigger": true},
+  {"query": "Can you check this WinDirStat CSV for hard links and tell me how much space is actually used?", "should_trigger": true},
+  {"query": "My Windows laptop is low on storage. How can I free up space without uninstalling apps?", "should_trigger": true},
+  {"query": "How do I keep my Codex chat history when I sign in on a different computer?", "should_trigger": false},
+  {"query": "Compare the Windows data drive with the last scan. Which folders grew?", "should_trigger": true},
+  {"query": "My Go build on Windows is returning stale results. Explain how the build cache works.", "should_trigger": false},
+  {"query": "On Windows, check how big Codex chats and temporary files are. Leave my conversations alone.", "should_trigger": true},
+  {"query": "Use winget to update WinDirStat and the rest of my installed apps.", "should_trigger": false},
+  {"query": "Only clear old Go build artifacts on my Windows machine. Keep downloaded modules.", "should_trigger": true},
+  {"query": "Why is Task Manager showing 100% disk activity even though I have plenty of free space?", "should_trigger": false},
+  {"query": "My Linux home partition is full. Can you show me what grew?", "should_trigger": false},
+  {"query": "Help me restore a deleted file from the Windows Recycle Bin.", "should_trigger": false},
+  {"query": "Windows Update needs another 8 GB before it will start. What can I get rid of without touching my downloads?", "should_trigger": true},
+  {"query": "I want my second JetBrains IDE to use the same keyboard shortcuts as the first one.", "should_trigger": false},
+  {"query": "I'm on Windows and have two GoLand versions. I want to remove the older one without losing my scratches or local history.", "should_trigger": true},
+  {"query": "Can you find the command that starts Codex in a different working directory on Windows?", "should_trigger": false},
+  {"query": "Explorer's storage bar turned red since my last build. Could the toolchain have left a lot of junk behind?", "should_trigger": true},
+  {"query": "I have two disks in my Windows PC. How do I change which one the BIOS boots from?", "should_trigger": false},
+  {"query": "The installer went onto my secondary drive but the Windows partition shrank by several gigs. Can you trace where those bytes went?", "should_trigger": true},
+  {"query": "My Windows build job fails with access denied when it tries to write to the Go cache. Help debug its permissions.", "should_trigger": false}
+]
